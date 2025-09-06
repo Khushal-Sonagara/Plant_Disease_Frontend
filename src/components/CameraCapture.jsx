@@ -74,14 +74,6 @@ export default function CameraCapture({ onCapture, onCancel }) {
         >
           Switch Camera
         </button>
-        {onCancel && (
-          <button
-            className="px-4 py-2 bg-gray-300 text-black rounded-lg hover:bg-gray-400 transition"
-            onClick={onCancel}
-          >
-            Cancel
-          </button>
-        )}
       </div>
     </div>
   );
